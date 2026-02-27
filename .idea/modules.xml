@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Fitness_Tracker_API.iml" filepath="$PROJECT_DIR$/.idea/modules/Fitness_Tracker_API.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Fitness Tracker API/task/Fitness_Tracker_API.Fitness_Tracker_API-task.iml" filepath="$PROJECT_DIR$/.idea/modules/Fitness Tracker API/task/Fitness_Tracker_API.Fitness_Tracker_API-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Fitness Tracker API/task/Fitness_Tracker_API.Fitness_Tracker_API-task.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Fitness Tracker API/task/Fitness_Tracker_API.Fitness_Tracker_API-task.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Fitness Tracker API/task/Fitness_Tracker_API.Fitness_Tracker_API-task.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Fitness Tracker API/task/Fitness_Tracker_API.Fitness_Tracker_API-task.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/util/Fitness_Tracker_API.util.iml" filepath="$PROJECT_DIR$/.idea/modules/util/Fitness_Tracker_API.util.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/util/Fitness_Tracker_API.util.main.iml" filepath="$PROJECT_DIR$/.idea/modules/util/Fitness_Tracker_API.util.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/util/Fitness_Tracker_API.util.test.iml" filepath="$PROJECT_DIR$/.idea/modules/util/Fitness_Tracker_API.util.test.iml" />
+    </modules>
+  </component>
+</project>

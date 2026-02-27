@@ -1,0 +1,15 @@
+# Build folders
+build/
+bin/
+out/
+
+# Database files
+fitness_db*
+
+# IDE settings
+.idea/
+*.iml
+.gradle/
+
+# Secrets (if any)
+application.properties

@@ -1,0 +1,42 @@
+type: edu
+files:
+  - name: src/fitnesstracker/FitnessTrackerApplication.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: test/DataRecord.java
+    learner_created: false
+  - name: test/FitnessTrackerTest.java
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: src/fitnesstracker/entity/FitnessRecord.java
+    visible: true
+    learner_created: true
+  - name: src/fitnesstracker/repository/FitnessRepository.java
+    visible: true
+    learner_created: true
+  - name: src/fitnesstracker/controller/FitnessController.java
+    visible: true
+    learner_created: true
+  - name: src/fitnesstracker/config/SecurityConfig.java
+    visible: true
+    learner_created: true
+  - name: src/fitnesstracker/service/UserDetailsServiceImpl.java
+    visible: true
+    learner_created: true
+  - name: src/fitnesstracker/controller/DeveloperController.java
+    visible: true
+    learner_created: true
+  - name: src/fitnesstracker/repository/DeveloperRepository.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/408/stages/2390/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 27 Feb 2026 12:21:51 UTC"
+record: 1
